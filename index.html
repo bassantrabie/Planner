@@ -107,6 +107,34 @@ nav b{font-size:17px}.f input[name=amt]{width:90px}
 .wt .wd{margin-bottom:10px;border-radius:14px;padding:8px 10px;background:color-mix(in srgb,var(--c) 10%,var(--bg));border-left:5px solid var(--c)}
 .wn{margin-top:12px;border-radius:14px;padding:8px 10px;background:color-mix(in srgb,#7d5a5a 12%,var(--bg));border-left:5px solid #7d5a5a}
 .wn #note{display:block;min-height:0;height:36px;resize:none;overflow:hidden;border:0;border-bottom:1px solid #7d5a5a;border-radius:0;background:transparent;padding:4px 2px}
+.ad .bm,.ad .bm:hover{bottom:calc(82px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--ac) 62%,#1c1a17);color:#fff}
+.ann{display:flex;justify-content:space-between;align-items:center;margin:6px 0 10px;font:600 16px var(--serif)}
+.ann .x{font-size:26px;padding:0 14px}
+.anc{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:10px;background:var(--bg)}
+.anc h3{margin:0 0 6px}.ani{font:15px/1.4 var(--serif);padding:2px 0}
+.anh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.anh b{font:700 30px var(--serif)}
+.ant{font:600 12px var(--mono,monospace);white-space:nowrap}.anm{font-size:12px;color:var(--mut);margin:2px 0 6px}
+.anb{display:flex;align-items:flex-end;gap:6px;height:64px;margin-top:6px}.anb i{flex:1;border-radius:4px 4px 0 0;background:color-mix(in srgb,var(--fg) 18%,var(--bg))}.anb i.cu{background:var(--fg)}
+.anl{display:flex;gap:6px;font-size:10px;color:var(--mut);margin-top:3px}.anl span{flex:1;text-align:center}
+.anr{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px dotted var(--line);font:14px var(--serif)}.anr:last-child{border:0}
+.adbk{position:fixed;inset:0;z-index:39;background:rgba(40,34,26,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:opacity .3s ease}.adbk.on{opacity:1;pointer-events:auto}
+.ad{width:min(360px,88vw);z-index:41;top:0;bottom:0}
+.ad .sdp{background:color-mix(in srgb,var(--ac) 30%,#f3eee4);max-height:none;height:100%;box-sizing:border-box;padding:calc(14px + env(safe-area-inset-top,0px)) 14px calc(24px + env(safe-area-inset-bottom,0px));border-radius:18px 0 0 18px}
+.ad .anc{background:rgba(255,252,246,.62);border-color:rgba(33,29,24,.16)}
+.antb{display:flex;gap:8px;margin:8px 0}.antb button{flex:1}.antb button.on{background:color-mix(in srgb,var(--ac) 62%,#1c1a17);color:#fff;border-color:transparent}
+.anp{height:6px;border-radius:3px;background:rgba(33,29,24,.1);margin:0 0 6px;overflow:hidden}.anp i{display:block;height:100%;background:var(--fg);border-radius:3px}
+.anty{width:100%;border-collapse:collapse;font:12px var(--mono)}.anty th{color:var(--mut);font-weight:500;text-align:right;padding:2px 3px}.anty td{text-align:right;padding:4px 3px;border-top:1px dotted var(--line)}.anty td:first-child,.anty th:first-child{text-align:left}.anty tr.sel td{background:rgba(33,29,24,.08)}.anty tr.tot td{border-top:1px solid var(--fg);font-weight:700}
+.hero .anh b{font-size:38px}
+.anch{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.anch::-webkit-scrollbar{display:none}.anch button{flex:none;white-space:nowrap;font-size:11px;padding:5px 10px}.anch button.on{background:color-mix(in srgb,var(--ac) 62%,#1c1a17);color:#fff;border-color:transparent}
+.anst{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 10px}.anst div{background:rgba(255,252,246,.6);border:1px solid rgba(33,29,24,.14);border-radius:12px;padding:8px 10px}.anst span{display:block;font:10px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.06em}.anst b{font:700 22px var(--serif)}.anst small{font:12px var(--mono);color:var(--mut);font-weight:400}
+.radw{position:relative;max-width:330px;margin:0 auto}.rad{width:100%;display:block;color:rgba(33,29,24,.55)}.rad line{stroke-width:1.7;stroke-linecap:round}.rad text{font:9px var(--mono);fill:var(--mut);text-anchor:middle;dominant-baseline:middle}
+.rcc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}.rc1{font:700 52px/1 var(--serif)}.rc1.sm{font-size:20px}.rc2{font:11px var(--mono);color:var(--mut);margin-top:4px}
+.trd{width:100%;display:block;color:rgba(33,29,24,.6)}.trd text{font:8px var(--mono);fill:var(--mut)}
+.plc{border-radius:18px;overflow:hidden;border:2px solid var(--fg);background:rgba(255,252,246,.6);margin-bottom:10px}.pls{display:block;width:100%}
+.plt{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:10px 14px 4px}.plt b{font:700 20px var(--serif)}.plt span{font:11px var(--mono);color:var(--mut);text-align:right}
+.pld{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:6px 18px 4px;justify-items:center}.pld u{text-decoration:none;font:9px var(--mono);color:var(--mut)}.pld i{width:16px;height:16px;border-radius:50%;border:1px solid rgba(33,29,24,.3)}.pld i.on{border-color:transparent}
+.sway{transform-origin:150px 200px;animation:swy 4s ease-in-out infinite alternate}@keyframes swy{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.anst b small{font:11px var(--mono)}
 </style></head><body><main id="app"></main>
 <script>
 const HAB=["Fajr","Breakfast","Morning Skincare","Morning Bodycare","Morning Lashcare","Morning Haircare","Work","Duhr","3L Water","Asr","Maghrib","Isha","Lunch","Dinner","Creatine","Vitamin","Night Skincare","Night Bodycare","Night Haircare","Night Lashcare","Above 2000 Kcal","Hobbies","Job Application","DevOps","Spirit","AI Engineer"];
@@ -176,14 +204,105 @@ const goalsY=()=>{const L=S.goals.filter(g=>g.l==="y"),n=L.filter(g=>g.d).length
 const goalsQ=q=>{const l="q"+q,c=COL[[0,3,6,9][q-1]],L=S.goals.filter(g=>g.l===l);return`<div class=qc style="--c:${c}"><div class=qh><b>Q${q}</b><small>${MN[q*3-3].slice(0,3)} – ${MN[q*3-1].slice(0,3)}</small></div>${L.map(g=>`<div class=qr><input type=checkbox data-act=tg data-id=${g.id} ${g.d?"checked":""}><span class="${g.d?"done":""}">${esc(g.t)}</span><button class=x data-act=del data-k=goals data-id=${g.id}>×</button></div>`).join("")}<div class="f qf"><input name=t aria-label="add a goal"><button data-act=addg data-l="${l}">+</button></div></div>`};
 const DD={type:"Expense",cat:"Food"};let OPEN=null;
 const DDM=(k,L)=>`<div class="dd ${OPEN===k?"open":""}"><button type=button class=ddb data-act=ddt data-k=${k}>${DD[k]}</button>${OPEN===k?`<div class=ddl>${L.map(o=>`<div class="ddo ${o===DD[k]?"sel":""}" data-act=ddo data-k=${k} data-v="${o}">${o}</div>`).join("")}</div>`:""}<input type=hidden name=${k} value="${DD[k]}"></div>`;
+let AN={y:T0.getFullYear(),m:T0.getMonth()},ANT="h";
+const mAdd=(y,m,i)=>{const t=y*12+m+i;return{y:Math.floor(t/12),m:t%12}};
+const cnt=(y,m)=>{const t=T0.getFullYear()*12+T0.getMonth(),c=y*12+m;return c>t?0:c==t?T0.getDate():dim(y,m)};
+const dk=(y,m,i)=>mk(y,m)+"-"+p(i);
+const hRate=(y,m,h)=>{const n=cnt(y,m);if(!n)return null;let s=0;for(let i=1;i<=n;i++)s+=hv(dk(y,m,i),h);return s/n};
+const allRate=(y,m)=>{if(!cnt(y,m)||!S.habits.length)return null;return S.habits.reduce((s,h)=>s+hRate(y,m,h),0)/S.habits.length};
+const tDays=(y,m,k)=>{let c=0;for(let i=1;i<=cnt(y,m);i++)c+=S[k][dk(y,m,i)]?1:0;return c};
+const best=(y,m,k)=>{let b=0,r=0;for(let i=1;i<=cnt(y,m);i++){r=S[k][dk(y,m,i)]?r+1:0;if(r>b)b=r}return b};
+const kf=n=>{const a=Math.abs(n),s=n<0?"−":"";return s+(a>=10000?Math.round(a/1000)+"k":a>=1000?Math.round(a/100)/10+"k":Math.round(a))};
+const tr=(d,txt,good=true)=>d==null?`<span class=ant>—</span>`:!d?`<span class=ant>＝ same</span>`:`<span class=ant style="color:${(d>0)==good?COL[5]:COL[1]}">${d>0?"▲":"▼"} ${txt}</span>`;
+const bars=(arr,mx,cur)=>`<div class=anb>${arr.map((v,i)=>`<i class="${i==cur?"cu":""}" style="height:${v==null?0:Math.max(4,Math.min(100,v/mx*100))}%"></i>`).join("")}</div>`;
+const ITEMS=()=>[...S.habits.map(h=>({n:h,k:"h"})),{n:"Gym",k:"gym"},{n:"Calisthenics",k:"cal"}];
+const dv=(it,s)=>it.k=="h"?hv(s,it.n):(S[it.k][s]?1:0);
+const dstr=d=>dk(d.getFullYear(),d.getMonth(),d.getDate());
+const dAt=s=>new Date(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10));
+const monthDays=(it,y,m)=>{let c=0;for(let i=1;i<=cnt(y,m);i++)c+=dv(it,dk(y,m,i))>=1?1:0;return c};
+let ANI=0;
+const INK="#211d18";
+const flw=(x,y,r,c)=>`<g stroke="${INK}" stroke-width="1.4">${[0,1,2,3,4].map(k=>`<circle cx="${(x+r*.8*Math.cos(k*1.2566-1.57)).toFixed(1)}" cy="${(y+r*.8*Math.sin(k*1.2566-1.57)).toFixed(1)}" r="${(r*.66).toFixed(1)}" fill="${c}"/>`).join("")}<circle cx="${x}" cy="${y}" r="${(r*.5).toFixed(1)}" fill="${COL[3]}"/></g>`;
+const plantCard=(s,lg)=>{
+ const H=s?Math.min(150,16+s*5.5):0,sx=t=>150+Math.sin(t*5)*6,sy=t=>200-H*t,n=Math.min(s,30);
+ let stem="",leaves="",fl="";
+ if(s){stem="M"+Array.from({length:21},(_,k)=>sx(k/20).toFixed(1)+","+sy(k/20).toFixed(1)).join(" L");
+  for(let i=0;i<n;i++){const t=(i+1)/(n+1)*.92+.04,side=i%2?1:-1,k=.6+.55*Math.sin(Math.PI*Math.min(1,t*1.05));leaves+=`<path d="M0 0C4-13 26-15 34 0C26 15 4 13 0 0ZM2 0H29" transform="translate(${sx(t).toFixed(1)} ${sy(t).toFixed(1)}) scale(${(side*k).toFixed(2)} ${k.toFixed(2)}) rotate(-22)" fill="${i%2?COL[5]:COL[4]}" stroke="${INK}" stroke-width="1.2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>`}
+  if(s>=7)fl+=flw(sx(1),sy(1)-6,15,COL[1]);
+  if(s>=14){fl+=flw(sx(.62)-34,sy(.62)-12,11,COL[2]);fl+=flw(sx(.5)+36,sy(.5)-12,11,COL[0])}
+ }else if(lg){stem="M150,200 C150,186 152,176 162,172";leaves=`<path d="M162 172C167 162 182 162 188 172C180 180 168 180 162 172ZM164 172H184" fill="${COL[4]}" fill-opacity=".6" stroke="${INK}" stroke-width="1.2"/>`}
+ const sun=s>=30?`<circle cx="252" cy="42" r="15" fill="${COL[3]}" stroke="${INK}" stroke-width="1.4"/>${Array.from({length:10},(_,k)=>{const a=k*.6283;return`<line x1="${(252+20*Math.cos(a)).toFixed(1)}" y1="${(42+20*Math.sin(a)).toFixed(1)}" x2="${(252+27*Math.cos(a)).toFixed(1)}" y2="${(42+27*Math.sin(a)).toFixed(1)}" stroke="${INK}" stroke-width="1.4" stroke-linecap="round"/>`}).join("")}`:`<circle cx="252" cy="42" r="15" fill="none" stroke="${INK}" stroke-opacity=".4" stroke-width="1.2" stroke-dasharray="3 3"/>`;
+ const gr=Array.from({length:14},(_,k)=>{const x=36+k*17+(k%2)*5;return`<path d="M${x} 224l-3 -7M${x} 224l0 -9M${x} 224l3 -7" stroke="${INK}" stroke-opacity=".55" stroke-width="1.1" fill="none" stroke-linecap="round" transform="translate(0 ${k%3*12})"/>`}).filter((_,k)=>k<4||k>9).join("");
+ return`<div class=plc><svg viewBox="0 0 300 270" class=pls><rect width="300" height="270" style="fill:color-mix(in srgb,var(--ac) 16%,#f8f4ea)"/><rect x="7" y="7" width="286" height="256" rx="14" fill="none" stroke="${INK}" stroke-width="1.5"/><rect x="12" y="12" width="276" height="246" rx="10" fill="none" stroke="${INK}" stroke-opacity=".35" stroke-width="1" stroke-dasharray="1 4"/>
+<g fill="#fff" stroke="${INK}" stroke-width="1.2"><path d="M44 52h50a12 12 0 0 0-6-19a16 16 0 0 0-30-4a14 14 0 0 0-14 23Z"/><path d="M204 144h44a9 9 0 0 0-4-14a12 12 0 0 0-23-3a10 10 0 0 0-17 17Z"/></g>${sun}
+<path d="M13 205 Q75 197 150 205 T287 205" fill="none" stroke="${INK}" stroke-width="1.6"/>${gr}
+<g class=sway><path d="${stem}" fill="none" stroke="${INK}" stroke-width="8" stroke-linecap="round"/><path d="${stem}" fill="none" stroke="${COL[4]}" stroke-width="4.6" stroke-linecap="round"/>${leaves}${fl}</g>
+<path d="M104 204H196L188 256Q187 262 181 262H119Q113 262 112 256Z" style="fill:color-mix(in srgb,var(--ac) 70%,#1c1a17)" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/>
+<g stroke="#f3eee4" stroke-opacity=".55" stroke-width="1.3" stroke-linecap="round"><line x1="107" y1="222" x2="193" y2="222"/><line x1="109" y1="238" x2="191" y2="238"/><line x1="130" y1="224" x2="128" y2="236"/><line x1="150" y1="224" x2="150" y2="236"/><line x1="170" y1="224" x2="172" y2="236"/><line x1="140" y1="240" x2="139" y2="255"/><line x1="160" y1="240" x2="161" y2="255"/></g>
+<rect x="98" y="196" width="104" height="16" rx="6" style="fill:color-mix(in srgb,var(--ac) 82%,#1c1a17)" stroke="${INK}" stroke-width="1.8"/></svg></div>`};
+const habitsTab=()=>{
+ const IT=ITEMS();ANI=Math.max(0,Math.min(ANI,IT.length-1));const it=IT[ANI],y=AN.y,nd=new Date(y,1,29).getDate()==29?366:365;
+ const today=new Date(T0.getFullYear(),T0.getMonth(),T0.getDate()),val=d=>dv(it,dstr(d))>=1;
+ const ks=[...Object.keys(S.log),...Object.keys(S.gym),...Object.keys(S.cal)].filter(k=>/^\d{4}-\d\d-\d\d$/.test(k)).sort();
+ const start=ks.length&&dAt(ks[0])<today?dAt(ks[0]):new Date(today),w0=new Date(today);w0.setDate(w0.getDate()-364);
+ let cur=0,lg=0,r=0,t12=0,n12=0;
+ for(let d=new Date(start);d<=today;d.setDate(d.getDate()+1)){const v=val(d);if(v){r++;lg=Math.max(lg,r)}else r=0;if(d>=w0){n12++;if(v)t12++}}
+ {const d=new Date(today);if(!val(d))d.setDate(d.getDate()-1);while(d>=start&&val(d)){cur++;d.setDate(d.getDate()-1)}}
+ const act=n12?Math.round(t12/n12*100):0,cx=150,r0=62;
+ const M=y==T0.getFullYear()?T0.getMonth():11,ser=Array.from({length:12},(_,m)=>cnt(y,m)?monthDays(it,y,m)/cnt(y,m):null),sd=Array.from({length:12},(_,m)=>cnt(y,m)?monthDays(it,y,m):null);
+ const dM=M>0&&ser[M]!=null&&ser[M-1]!=null?Math.round((ser[M]-ser[M-1])*100):null;
+ let bm=0,by=0,r1=0,r2=0;for(let d=new Date(y,0,1);d.getFullYear()==y&&d<=today;d.setDate(d.getDate()+1)){const v=val(d);r1=v?r1+1:0;if(r1>by)by=r1;if(d.getMonth()==M){r2=v?r2+1:0;if(r2>bm)bm=r2}}
+ const mlabs=`<div class=anl>${MN.map(x=>`<span>${x.slice(0,3)}</span>`).join("")}</div>`;
+ const ov=Array.from({length:12},(_,m)=>{const c=cnt(y,m);return c?IT.reduce((s,t)=>s+monthDays(t,y,m)/c,0)/IT.length:null});
+ const vs=ov.filter(v=>v!=null);let trd=`<div class=anm>No data for ${y} yet.</div>`;
+ if(vs.length){let lo=Math.max(0,Math.min(...vs)-.08),hi=Math.min(1,Math.max(...vs)+.08);if(hi-lo<.2){lo=Math.max(0,(hi+lo)/2-.1);hi=Math.min(1,lo+.2)}
+  const X=i=>26+i*(286/11),Yy=v=>118-(v-lo)/(hi-lo)*100,idx=ov.map((v,i)=>v==null?-1:i).filter(i=>i>=0),L=idx[idx.length-1],pv=idx.length>1?ov[idx[idx.length-2]]:null;
+  let segs="",area=`M${X(idx[0])},118`;idx.forEach((i,n)=>{area+=` L${X(i).toFixed(1)},${Yy(ov[i]).toFixed(1)}`;if(n){const a=idx[n-1],c=ov[i]>ov[a]?COL[5]:ov[i]<ov[a]?COL[1]:"#8f887b";segs+=`<line x1="${X(a).toFixed(1)}" y1="${Yy(ov[a]).toFixed(1)}" x2="${X(i).toFixed(1)}" y2="${Yy(ov[i]).toFixed(1)}" stroke="${c}" stroke-width="2.6" stroke-linecap="round"/>`}});
+  area+=` L${X(L).toFixed(1)},118 Z`;
+  const dots=idx.map(i=>`<circle cx="${X(i).toFixed(1)}" cy="${Yy(ov[i]).toFixed(1)}" r="${i==L?4:2.5}" fill="${i==L?"var(--fg)":"var(--bg)"}" stroke="var(--fg)" stroke-width="1.2"/>`).join("");
+  const hiI=idx.reduce((a,i)=>ov[i]>ov[a]?i:a,idx[0]),loI=idx.reduce((a,i)=>ov[i]<ov[a]?i:a,idx[0]),dl=pv==null?null:Math.round((ov[L]-pv)*100);
+  trd=`<div class=anh><b>${Math.round(ov[L]*100)}%</b>${tr(dl,Math.abs(dl||0)+" pts vs "+MN[idx[idx.length-2]===undefined?L:idx[idx.length-2]].slice(0,3))}</div>
+<svg class=trd viewBox="0 0 320 142"><g stroke="currentColor" stroke-opacity=".18" stroke-dasharray="2 3">${[18,68,118].map(v=>`<line x1="26" y1="${v}" x2="312" y2="${v}"/>`).join("")}</g><text x="2" y="21">${Math.round(hi*100)}%</text><text x="2" y="71">${Math.round((hi+lo)/2*100)}%</text><text x="2" y="121">${Math.round(lo*100)}%</text><path d="${area}" fill="${COL[7]}" fill-opacity=".16"/>${segs}${dots}<text x="${X(L).toFixed(1)}" y="${(Yy(ov[L])-9).toFixed(1)}" text-anchor="middle" style="fill:var(--fg);font-weight:700">${Math.round(ov[L]*100)}%</text>${MN.map((n,i)=>`<text x="${X(i).toFixed(1)}" y="136" text-anchor="middle">${n.slice(0,1)}</text>`).join("")}</svg>
+<div class=anm>High: <b>${MN[hiI].slice(0,3)} ${Math.round(ov[hiI]*100)}%</b> · Low: <b>${MN[loI].slice(0,3)} ${Math.round(ov[loI]*100)}%</b></div>`}
+ return`<div class=anch>${IT.map((t,i)=>`<button class="${i==ANI?"on":""}" data-act=anh data-i=${i}>${esc(t.n)}</button>`).join("")}</div>
+<div class=anst><div><span>Best this month</span><b style="color:${COL[7]}">${bm} <small>day${bm==1?"":"s"} · ${MN[M].slice(0,3)}</small></b></div><div><span>Best this year</span><b>${by} <small>day${by==1?"":"s"} · ${y}</small></b></div></div>
+${plantCard(cur,lg)}
+<div class=anc><h3>Overall active · all months</h3>${trd}</div>`};
+const budgetTab=()=>{
+ const {y,m}=AN,P=mAdd(y,m,-1),pn=MN[P.m],now=T0.getFullYear()*12+T0.getMonth(),live=y*12+m==now;
+ const rg=(q,c)=>[mk(q.y,q.m)+"-01",mk(q.y,q.m)+"-"+p(c)],tt=(t,q,c)=>{const r=rg(q,c);return tot(t,r[0],r[1])};
+ const Mo=(yy,i)=>{const q={y:yy,m:i},inc=tt("Income",q,31),sv=tt("Saving",q,31),sp=tt("Expense",q,31),bg=S.budget[mk(yy,i)]||0,rem=bg?Math.max(0,bg-sp):0;return{inc,sv,sp,rem,sa:inc+sv+rem}};
+ const Y=Array.from({length:12},(_,i)=>({i,fut:y*12+i>now,...Mo(y,i)}));
+ const act=Y.filter(r=>!r.fut),sum=k=>act.reduce((s,r)=>s+r[k],0),tsp=sum("sp"),ts=sum("sa");
+ let run=0;const rows=Y.map(r=>{if(!r.fut)run+=r.sa;return`<tr class="${r.i==m?"sel":""}"><td>${MN[r.i].slice(0,3)}</td><td>${r.fut?"":kf(r.sp)}</td><td>${r.fut?"":kf(r.sa)}</td><td><b>${r.fut?"":kf(run)}</b></td></tr>`}).join("");
+ const used=y==T0.getFullYear()?T0.getMonth()+1:y<T0.getFullYear()?12:0,proj=used?Math.round(ts/used*12):0;
+ const c=live?T0.getDate():dim(y,m),c0=live?Math.min(c,dim(P.y,P.m)):dim(P.y,P.m);
+ const cur=Mo(y,m),prv=Mo(P.y,P.m),spc=[tt("Expense",{y,m},c),tt("Expense",P,c0)],sac=[cur.sa,prv.sa];
+ const line=(l,v,good)=>`<div class=anr><span>${l}</span>${v[0]||v[1]?`<span><b>${fm(v[0])}</b> ${tr(Math.round(v[0]-v[1]),fm(Math.abs(Math.round(v[0]-v[1]))),good)}</span>`:`<span class=ant>—</span>`}</div>`;
+ const r1=rg({y,m},dim(y,m)),cats={};S.tx.filter(x=>x.type==="Expense"&&x.date>=r1[0]&&x.date<=r1[1]).forEach(x=>cats[x.cat]=(cats[x.cat]||0)+x.amt);
+ const cl=Object.entries(cats).sort((a,b)=>b[1]-a[1]),cm=cl.length?cl[0][1]:1,ce=cl.reduce((s,x)=>s+x[1],0);
+ const bg=S.budget[mk(y,m)],spent=cur.sp,per=cnt(y,m)?spent/cnt(y,m):0;
+ return`<div class="anc hero"><h3>Saved in ${y}</h3><div class=anh><b>${kf(ts)}</b><span class=anm>everything except spending</span></div>
+<div class=anm>Income <b>${fm(sum("inc"))}</b> · Saving <b>${fm(sum("sv"))}</b> · Budget left <b>${fm(sum("rem"))}</b></div>
+<div class=anm>Spent so far: <b>${fm(tsp)}</b></div>
+${used&&used<12&&ts?`<div class=ani>At this pace you’ll have saved about <b>${kf(proj)}</b> by December.</div>`:""}</div>
+<div class=anc><h3>Year at a glance</h3><table class=anty><tr><th></th><th>Spent</th><th>Saved</th><th>Total saved</th></tr>${rows}<tr class=tot><td>All</td><td>${kf(tsp)}</td><td>${kf(ts)}</td><td></td></tr></table></div>
+<div class=anc><h3>Where it went · ${MN[m]}</h3>${cl.length?cl.map(([k,v])=>`<div class=anr><span>${esc(k)}</span><span><b>${fm(v)}</b> <span class=anm>${Math.round(v/ce*100)}%</span></span></div><div class=anp><i style="width:${v/cm*100}%"></i></div>`).join(""):`<div class=anm>No expenses yet</div>`}<div class=anm style="margin-top:8px">Daily average: <b>${fm(Math.round(per))}</b>${live&&per?` · projected ${fm(Math.round(per*dim(y,m)))}`:""}</div>
+${bg?`<div class=anm>Budget ${fm(bg)} · used ${Math.round(spent/bg*100)}% · left ${fm(Math.max(0,bg-spent))}</div><div class=anp><i style="width:${Math.min(100,spent/bg*100)}%;background:${spent>bg?COL[1]:COL[5]}"></i></div>`:""}</div>`};
+const analysis=()=>`<div class=spt>Analysis</div>
+<div class=antb><button class="${ANT=="h"?"on":""}" data-act=ant data-t=h>Habits</button><button class="${ANT=="b"?"on":""}" data-act=ant data-t=b>Budget</button></div>
+<div class=ann><button class=x data-act=${ANT=="h"?"any":"anm"} data-i=-1>‹</button><b>${ANT=="h"?AN.y:MN[AN.m]+" "+AN.y}</b><button class=x data-act=${ANT=="h"?"any":"anm"} data-i=1>›</button></div>${ANT=="h"?habitsTab():budgetTab()}`;
+const AD=document.createElement("aside");AD.className="sd ad";AD.innerHTML=`<button class=bm data-act=bma aria-expanded=false aria-label="Analysis">Stats</button><div class=sdp></div>`;document.body.append(AD);
+AD.style.setProperty("--ac",COL[7]);
+const BK=document.createElement("div");BK.className="adbk";BK.dataset.act="bma";document.body.append(BK);
 const SD=document.createElement("aside");SD.className="sd";SD.innerHTML=`<button class=bm data-act=bm aria-expanded=false aria-label="Shopping list">Shop</button><div class=sdp></div>`;document.body.append(SD);
 const fit=n=>{n.style.height="auto";n.style.height=n.scrollHeight+"px"};
 const keepRender=()=>{const q=()=>document.querySelectorAll(".fg input:not([type=hidden])"),v=[...q()].map(i=>i.value);render();q().forEach((i,n)=>i.value=v[n])};
-function render(){SD.lastChild.innerHTML=shop();const t=V.tab;document.getElementById("app").innerHTML=`<nav><b>Planner ’${String(V.y).slice(2)}</b>${["year","month","week"].map(x=>`<button class="${t==x?"on":""}" data-act=tab data-t=${x}>${x[0].toUpperCase()+x.slice(1)}</button>`).join("")}</nav>`+(t=="year"?year():t=="month"?month():week())}
+function render(){SD.lastChild.innerHTML=shop();if(AD.classList.contains("open")){const pn=AD.lastChild,st=pn.scrollTop,c1=pn.querySelector(".anch"),sl=c1?c1.scrollLeft:0;pn.innerHTML=analysis();pn.scrollTop=st;const c2=pn.querySelector(".anch");if(c2)c2.scrollLeft=sl}const t=V.tab;document.getElementById("app").innerHTML=`<nav><b>Planner ’${String(V.y).slice(2)}</b>${["year","month","week"].map(x=>`<button class="${t==x?"on":""}" data-act=tab data-t=${x}>${x[0].toUpperCase()+x.slice(1)}</button>`).join("")}</nav>`+(t=="year"?year():t=="month"?month():week())}
 document.addEventListener("click",e=>{const el=e.target.closest("[data-act]");if(!el){if(OPEN){OPEN=null;keepRender()}return}const d=el.dataset,a=d.act,f=el.closest(".f"),v=n=>f&&f.querySelector(`[name=${n}]`)?f.querySelector(`[name=${n}]`).value.trim():"";
 const fx=n=>{const f2=el.closest(".card")||document,i=f2.querySelector(`[name=${n}]`);return i?i.value.trim():""};
 if(a!="ddt"&&a!="ddo")OPEN=null;
-if(a=="bm"){el.setAttribute("aria-expanded",SD.classList.toggle("open"))}else if(a=="tab")V.tab=d.t;else if(a=="hn"){const r=el.getBoundingClientRect(),sd=e.clientX>r.left+r.width/2?1:-1,t=Date.now();if(LT.s===sd&&t-LT.t<450){if(V.tab=="month"){V.m+=sd;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else V.w=ds(add(pd(V.w),7*sd));LT={}}else LT={s:sd,t:t}}else if(a=="yr")V.y+=+d.n;else if(a=="gm"){V.tab="month";V.m=+d.m}else if(a=="mo"){V.m+=+d.n;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else if(a=="wk")V.w=ds(add(pd(V.w),+d.n));
+if(a=="bm"){const o=SD.classList.toggle("open");el.setAttribute("aria-expanded",o);if(o){AD.classList.remove("open");AD.firstChild.setAttribute("aria-expanded",false);BK.classList.remove("on")}}else if(a=="bma"){const o=AD.classList.toggle("open");AD.firstChild.setAttribute("aria-expanded",o);BK.classList.toggle("on",o);if(o){SD.classList.remove("open");SD.firstChild.setAttribute("aria-expanded",false)}}else if(a=="anm"){AN=mAdd(AN.y,AN.m,+d.i)}else if(a=="ant"){ANT=d.t}else if(a=="any"){AN.y+=+d.i}else if(a=="anh"){ANI=+d.i}else if(a=="tab")V.tab=d.t;else if(a=="hn"){const r=el.getBoundingClientRect(),sd=e.clientX>r.left+r.width/2?1:-1,t=Date.now();if(LT.s===sd&&t-LT.t<450){if(V.tab=="month"){V.m+=sd;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else V.w=ds(add(pd(V.w),7*sd));LT={}}else LT={s:sd,t:t}}else if(a=="yr")V.y+=+d.n;else if(a=="gm"){V.tab="month";V.m=+d.m}else if(a=="mo"){V.m+=+d.n;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else if(a=="wk")V.w=ds(add(pd(V.w),+d.n));
 else if(a=="addg"){if(!v("t")){f.querySelector("input").focus();return}S.goals.push({id:uid(),l:d.l,t:v("t"),d:0})}else if(a=="adds"){if(!v("t")){f.querySelector("input").focus();return}S.shop.push({id:uid(),t:v("t"),d:0})}else if(a=="tgs"){const g=S.shop.find(x=>x.id==d.id);g.d=!g.d}else if(a=="tg"){const g=S.goals.find(x=>x.id==d.id);g.d=!g.d}
 else if(a=="addl"){if(!v("t")){f.querySelector("input").focus();return}S.lists.push({id:uid(),c:d.c,t:v("t"),d:0})}else if(a=="ddt"){OPEN=OPEN===d.k?null:d.k}else if(a=="ddo"){DD[d.k]=d.v;OPEN=null}else if(a=="dev"){const t=Date.now();if(LT3.id===d.id&&t-LT3.t<400){S.events=S.events.filter(x=>x.id!=d.id);LT3={}}else LT3={id:d.id,t:t}}else if(a=="tl"){const t=Date.now();if(LT2.id===d.id&&t-LT2.t<400){const g=S.lists.find(x=>x.id==d.id);g.d=!g.d;LT2={}}else LT2={id:d.id,t:t}}
 else if(a=="addt"){if(v("t"))S.tasks.push({id:uid(),date:d.d,t:v("t"),d:0})}else if(a=="tt"){const g=S.tasks.find(x=>x.id==d.id);g.d=!g.d}
