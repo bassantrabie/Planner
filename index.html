@@ -135,6 +135,7 @@ nav b{font-size:17px}.f input[name=amt]{width:90px}
 .pld{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:6px 18px 4px;justify-items:center}.pld u{text-decoration:none;font:9px var(--mono);color:var(--mut)}.pld i{width:16px;height:16px;border-radius:50%;border:1px solid rgba(33,29,24,.3)}.pld i.on{border-color:transparent}
 .sway{transform-origin:150px 200px;animation:swy 4s ease-in-out infinite alternate}@keyframes swy{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
 .anst b small{font:11px var(--mono)}
+body.so .ad .bm{opacity:0;pointer-events:none}.ad .bm{transition:opacity .25s}
 </style></head><body><main id="app"></main>
 <script>
 const HAB=["Fajr","Breakfast","Morning Skincare","Morning Bodycare","Morning Lashcare","Morning Haircare","Work","Duhr","3L Water","Asr","Maghrib","Isha","Lunch","Dinner","Creatine","Vitamin","Night Skincare","Night Bodycare","Night Haircare","Night Lashcare","Above 2000 Kcal","Hobbies","Job Application","DevOps","Spirit","AI Engineer"];
@@ -212,7 +213,7 @@ const hRate=(y,m,h)=>{const n=cnt(y,m);if(!n)return null;let s=0;for(let i=1;i<=
 const allRate=(y,m)=>{if(!cnt(y,m)||!S.habits.length)return null;return S.habits.reduce((s,h)=>s+hRate(y,m,h),0)/S.habits.length};
 const tDays=(y,m,k)=>{let c=0;for(let i=1;i<=cnt(y,m);i++)c+=S[k][dk(y,m,i)]?1:0;return c};
 const best=(y,m,k)=>{let b=0,r=0;for(let i=1;i<=cnt(y,m);i++){r=S[k][dk(y,m,i)]?r+1:0;if(r>b)b=r}return b};
-const kf=n=>{const a=Math.abs(n),s=n<0?"−":"";return s+(a>=10000?Math.round(a/1000)+"k":a>=1000?Math.round(a/100)/10+"k":Math.round(a))};
+const kf=n=>{const a=Math.abs(n),s=n<0?"−":"";return s+(a>=100000?Math.round(a/1000)+"k":a>=1000?Math.round(a/100)/10+"k":Math.round(a))};
 const tr=(d,txt,good=true)=>d==null?`<span class=ant>—</span>`:!d?`<span class=ant>＝ same</span>`:`<span class=ant style="color:${(d>0)==good?COL[5]:COL[1]}">${d>0?"▲":"▼"} ${txt}</span>`;
 const bars=(arr,mx,cur)=>`<div class=anb>${arr.map((v,i)=>`<i class="${i==cur?"cu":""}" style="height:${v==null?0:Math.max(4,Math.min(100,v/mx*100))}%"></i>`).join("")}</div>`;
 const ITEMS=()=>[...S.habits.map(h=>({n:h,k:"h"})),{n:"Gym",k:"gym"},{n:"Calisthenics",k:"cal"}];
@@ -282,10 +283,7 @@ const budgetTab=()=>{
  const r1=rg({y,m},dim(y,m)),cats={};S.tx.filter(x=>x.type==="Expense"&&x.date>=r1[0]&&x.date<=r1[1]).forEach(x=>cats[x.cat]=(cats[x.cat]||0)+x.amt);
  const cl=Object.entries(cats).sort((a,b)=>b[1]-a[1]),cm=cl.length?cl[0][1]:1,ce=cl.reduce((s,x)=>s+x[1],0);
  const bg=S.budget[mk(y,m)],spent=cur.sp,per=cnt(y,m)?spent/cnt(y,m):0;
- return`<div class="anc hero"><h3>Saved in ${y}</h3><div class=anh><b>${kf(ts)}</b><span class=anm>everything except spending</span></div>
-<div class=anm>Income <b>${fm(sum("inc"))}</b> · Saving <b>${fm(sum("sv"))}</b> · Budget left <b>${fm(sum("rem"))}</b></div>
-<div class=anm>Spent so far: <b>${fm(tsp)}</b></div>
-${used&&used<12&&ts?`<div class=ani>At this pace you’ll have saved about <b>${kf(proj)}</b> by December.</div>`:""}</div>
+ return`<div class="anc hero"><h3>Saved in ${y}</h3><div class=anh><b>${fm(ts)}</b></div></div>
 <div class=anc><h3>Year at a glance</h3><table class=anty><tr><th></th><th>Spent</th><th>Saved</th><th>Total saved</th></tr>${rows}<tr class=tot><td>All</td><td>${kf(tsp)}</td><td>${kf(ts)}</td><td></td></tr></table></div>
 <div class=anc><h3>Where it went · ${MN[m]}</h3>${cl.length?cl.map(([k,v])=>`<div class=anr><span>${esc(k)}</span><span><b>${fm(v)}</b> <span class=anm>${Math.round(v/ce*100)}%</span></span></div><div class=anp><i style="width:${v/cm*100}%"></i></div>`).join(""):`<div class=anm>No expenses yet</div>`}<div class=anm style="margin-top:8px">Daily average: <b>${fm(Math.round(per))}</b>${live&&per?` · projected ${fm(Math.round(per*dim(y,m)))}`:""}</div>
 ${bg?`<div class=anm>Budget ${fm(bg)} · used ${Math.round(spent/bg*100)}% · left ${fm(Math.max(0,bg-spent))}</div><div class=anp><i style="width:${Math.min(100,spent/bg*100)}%;background:${spent>bg?COL[1]:COL[5]}"></i></div>`:""}</div>`};
@@ -295,6 +293,7 @@ const analysis=()=>`<div class=spt>Analysis</div>
 const AD=document.createElement("aside");AD.className="sd ad";AD.innerHTML=`<button class=bm data-act=bma aria-expanded=false aria-label="Analysis">Stats</button><div class=sdp></div>`;document.body.append(AD);
 AD.style.setProperty("--ac",COL[7]);
 const BK=document.createElement("div");BK.className="adbk";BK.dataset.act="bma";document.body.append(BK);
+const BS=document.createElement("div");BS.className="adbk";BS.dataset.act="bm";document.body.append(BS);
 const SD=document.createElement("aside");SD.className="sd";SD.innerHTML=`<button class=bm data-act=bm aria-expanded=false aria-label="Shopping list">Shop</button><div class=sdp></div>`;document.body.append(SD);
 const fit=n=>{n.style.height="auto";n.style.height=n.scrollHeight+"px"};
 const keepRender=()=>{const q=()=>document.querySelectorAll(".fg input:not([type=hidden])"),v=[...q()].map(i=>i.value);render();q().forEach((i,n)=>i.value=v[n])};
@@ -302,7 +301,7 @@ function render(){SD.lastChild.innerHTML=shop();if(AD.classList.contains("open")
 document.addEventListener("click",e=>{const el=e.target.closest("[data-act]");if(!el){if(OPEN){OPEN=null;keepRender()}return}const d=el.dataset,a=d.act,f=el.closest(".f"),v=n=>f&&f.querySelector(`[name=${n}]`)?f.querySelector(`[name=${n}]`).value.trim():"";
 const fx=n=>{const f2=el.closest(".card")||document,i=f2.querySelector(`[name=${n}]`);return i?i.value.trim():""};
 if(a!="ddt"&&a!="ddo")OPEN=null;
-if(a=="bm"){const o=SD.classList.toggle("open");el.setAttribute("aria-expanded",o);if(o){AD.classList.remove("open");AD.firstChild.setAttribute("aria-expanded",false);BK.classList.remove("on")}}else if(a=="bma"){const o=AD.classList.toggle("open");AD.firstChild.setAttribute("aria-expanded",o);BK.classList.toggle("on",o);if(o){SD.classList.remove("open");SD.firstChild.setAttribute("aria-expanded",false)}}else if(a=="anm"){AN=mAdd(AN.y,AN.m,+d.i)}else if(a=="ant"){ANT=d.t}else if(a=="any"){AN.y+=+d.i}else if(a=="anh"){ANI=+d.i}else if(a=="tab")V.tab=d.t;else if(a=="hn"){const r=el.getBoundingClientRect(),sd=e.clientX>r.left+r.width/2?1:-1,t=Date.now();if(LT.s===sd&&t-LT.t<450){if(V.tab=="month"){V.m+=sd;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else V.w=ds(add(pd(V.w),7*sd));LT={}}else LT={s:sd,t:t}}else if(a=="yr")V.y+=+d.n;else if(a=="gm"){V.tab="month";V.m=+d.m}else if(a=="mo"){V.m+=+d.n;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else if(a=="wk")V.w=ds(add(pd(V.w),+d.n));
+if(a=="bm"){const o=SD.classList.toggle("open");SD.firstChild.setAttribute("aria-expanded",o);BS.classList.toggle("on",o);document.body.classList.toggle("so",o);if(o){AD.classList.remove("open");AD.firstChild.setAttribute("aria-expanded",false);BK.classList.remove("on")}}else if(a=="bma"){const o=AD.classList.toggle("open");AD.firstChild.setAttribute("aria-expanded",o);BK.classList.toggle("on",o);if(o){SD.classList.remove("open");SD.firstChild.setAttribute("aria-expanded",false);BS.classList.remove("on");document.body.classList.remove("so")}}else if(a=="anm"){AN=mAdd(AN.y,AN.m,+d.i)}else if(a=="ant"){ANT=d.t}else if(a=="any"){AN.y+=+d.i}else if(a=="anh"){ANI=+d.i}else if(a=="tab")V.tab=d.t;else if(a=="hn"){const r=el.getBoundingClientRect(),sd=e.clientX>r.left+r.width/2?1:-1,t=Date.now();if(LT.s===sd&&t-LT.t<450){if(V.tab=="month"){V.m+=sd;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else V.w=ds(add(pd(V.w),7*sd));LT={}}else LT={s:sd,t:t}}else if(a=="yr")V.y+=+d.n;else if(a=="gm"){V.tab="month";V.m=+d.m}else if(a=="mo"){V.m+=+d.n;if(V.m<0){V.m=11;V.y--}if(V.m>11){V.m=0;V.y++}}else if(a=="wk")V.w=ds(add(pd(V.w),+d.n));
 else if(a=="addg"){if(!v("t")){f.querySelector("input").focus();return}S.goals.push({id:uid(),l:d.l,t:v("t"),d:0})}else if(a=="adds"){if(!v("t")){f.querySelector("input").focus();return}S.shop.push({id:uid(),t:v("t"),d:0})}else if(a=="tgs"){const g=S.shop.find(x=>x.id==d.id);g.d=!g.d}else if(a=="tg"){const g=S.goals.find(x=>x.id==d.id);g.d=!g.d}
 else if(a=="addl"){if(!v("t")){f.querySelector("input").focus();return}S.lists.push({id:uid(),c:d.c,t:v("t"),d:0})}else if(a=="ddt"){OPEN=OPEN===d.k?null:d.k}else if(a=="ddo"){DD[d.k]=d.v;OPEN=null}else if(a=="dev"){const t=Date.now();if(LT3.id===d.id&&t-LT3.t<400){S.events=S.events.filter(x=>x.id!=d.id);LT3={}}else LT3={id:d.id,t:t}}else if(a=="tl"){const t=Date.now();if(LT2.id===d.id&&t-LT2.t<400){const g=S.lists.find(x=>x.id==d.id);g.d=!g.d;LT2={}}else LT2={id:d.id,t:t}}
 else if(a=="addt"){if(v("t"))S.tasks.push({id:uid(),date:d.d,t:v("t"),d:0})}else if(a=="tt"){const g=S.tasks.find(x=>x.id==d.id);g.d=!g.d}
